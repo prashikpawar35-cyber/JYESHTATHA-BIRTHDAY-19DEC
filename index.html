@@ -1,641 +1,590 @@
+
 <!DOCTYPE html>
-<html lang="mr">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Happy Birthday Jyeshtatha — १९ डिसेंबर</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <style>
-    :root {
-      --bg-deep: #0c0517;
-      --bg-mid: #17092b;
-      --surface: rgba(31, 13, 58, 0.72);
-      --surface-solid: #1e0c38;
-      --border: rgba(216, 180, 254, 0.18);
-      --text: #f5efff;
-      --muted: #c4b0e6;
-      --lavender: #d8b4fe;
-      --amethyst: #a855f7;
-      --gold: #f3c677;
-      --rose: #e879f9;
-    }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080610">
+<title>Happy Birthday Jyeshtatha ❤️</title>
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-    html {
-      scroll-behavior: smooth;
-    }
+<style>
+:root{
+ --bg:#080610;
+ --panel:#130d20;
+ --purple:#a855f7;
+ --lavender:#e0b7ff;
+ --gold:#f3c677;
+ --white:#fff;
+ --muted:#c8bad8;
+ --border:rgba(216,180,254,.2);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+ background:var(--bg);
+ color:var(--white);
+ font-family:Inter,sans-serif;
+ overflow-x:hidden;
+}
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:-2;
+ background:
+ radial-gradient(ellipse at 20% 10%,#34104c 0%,transparent 42%),
+ radial-gradient(ellipse at 85% 70%,#24104a 0%,transparent 45%),
+ #080610;
+}
+button{font-family:inherit;cursor:pointer}
+.en{font-family:"Cormorant Garamond",serif}
+.mr{font-family:"Noto Serif Devanagari",serif}
 
-    body {
-      min-height: 100vh;
-      background: radial-gradient(circle at 20% 15%, #260d47 0%, var(--bg-mid) 45%, var(--bg-deep) 100%);
-      color: var(--text);
-      font-family: 'Noto Serif Devanagari', 'Inter', sans-serif;
-      line-height: 1.7;
-      overflow-x: hidden;
-      position: relative;
-    }
+#particles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ z-index:5;
+ overflow:hidden;
+}
+.particle{
+ position:absolute;
+ bottom:-30px;
+ animation:rise linear forwards;
+ opacity:.8;
+}
+@keyframes rise{
+ to{transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+.star{
+ position:fixed;
+ width:2px;height:2px;
+ background:#fff;
+ border-radius:50%;
+ box-shadow:0 0 10px #d8b4fe;
+ animation:twinkle 3s infinite alternate;
+ pointer-events:none;
+}
+@keyframes twinkle{
+ from{opacity:.1;transform:scale(.7)}
+ to{opacity:1;transform:scale(1.5)}
+}
 
-    .en {
-      font-family: 'Cormorant Garamond', Georgia, serif;
-    }
+.hero{
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ flex-direction:column;
+ text-align:center;
+ padding:35px 18px;
+ position:relative;
+}
+.hero:after{
+ content:"";
+ position:absolute;
+ width:min(90vw,550px);
+ height:min(90vw,550px);
+ border-radius:50%;
+ background:#9323ed;
+ filter:blur(130px);
+ opacity:.15;
+ z-index:-1;
+}
+.eyebrow{
+ color:var(--gold);
+ letter-spacing:4px;
+ font-size:11px;
+ border:1px solid #9e72bd66;
+ padding:10px 18px;
+ border-radius:30px;
+}
+.hero h1{
+ font-family:"Cormorant Garamond",serif;
+ font-size:clamp(46px,10vw,85px);
+ line-height:1;
+ margin:30px 0 18px;
+ text-shadow:0 0 25px #a855f7;
+}
+.hero h1 span{
+ display:block;
+ color:var(--lavender);
+ font-style:italic;
+}
+.hero-sub{
+ color:var(--muted);
+ max-width:560px;
+ line-height:1.8;
+ font-size:14px;
+}
+.date{
+ margin:30px 0 10px;
+ font-size:clamp(27px,7vw,48px);
+ font-weight:300;
+ letter-spacing:8px;
+ color:#f1d5ff;
+ text-shadow:0 0 15px #bc67ff,0 0 40px #8c36e9;
+ animation:dateGlow 2s infinite alternate;
+}
+@keyframes dateGlow{
+ to{transform:scale(1.04);text-shadow:0 0 30px #dca6ff,0 0 65px #9238ff}
+}
+.date-caption{
+ font-size:12px;
+ letter-spacing:3px;
+ color:var(--gold);
+}
+.btn{
+ padding:14px 25px;
+ border-radius:40px;
+ border:1px solid #b66cff;
+ color:white;
+ background:linear-gradient(120deg,#6d28a5,#a855f7);
+ box-shadow:0 0 25px #9333ea55;
+ font-size:13px;
+ transition:.3s;
+}
+.btn:hover{transform:translateY(-4px);box-shadow:0 0 35px #a855f7}
+.btn-outline{
+ background:transparent;
+ border:1px solid var(--border);
+}
+.hero-buttons{
+ display:flex;
+ flex-wrap:wrap;
+ justify-content:center;
+ gap:12px;
+ margin-top:28px;
+}
+.scroll{
+ margin-top:55px;
+ color:#a997bd;
+ font-size:11px;
+ letter-spacing:3px;
+ animation:bob 2s infinite;
+}
+@keyframes bob{50%{transform:translateY(8px)}}
 
-    .sans {
-      font-family: 'Inter', sans-serif;
-    }
+.container{
+ max-width:1000px;
+ padding:0 18px 80px;
+ margin:auto;
+}
+.section{
+ margin:25px 0;
+ padding:35px 25px;
+ border:1px solid var(--border);
+ background:linear-gradient(145deg,#1b102aee,#100a1bee);
+ border-radius:25px;
+ box-shadow:0 20px 60px #0007;
+}
+.section-head{text-align:center;margin-bottom:28px}
+.kicker{
+ color:var(--gold);
+ font-size:10px;
+ letter-spacing:4px;
+}
+.section h2{
+ font-family:"Cormorant Garamond",serif;
+ font-size:clamp(29px,6vw,42px);
+ color:var(--lavender);
+ margin:8px 0;
+}
+.section-desc{
+ color:var(--muted);
+ font-size:13px;
+ line-height:1.8;
+}
 
-    /* Ambient dark purple animations */
-    .ambient-layer {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      overflow: hidden;
-    }
+/* LETTER */
+.letter{
+ max-width:700px;
+ margin:auto;
+ padding:30px;
+ border:1px solid #a855f766;
+ border-radius:20px;
+ background:linear-gradient(145deg,#28123d,#120a1e);
+ text-align:left;
+ line-height:2;
+ color:#eee1ff;
+}
+.letter .signature{
+ margin-top:20px;
+ color:var(--gold);
+ font-family:"Cormorant Garamond",serif;
+ font-size:25px;
+ font-style:italic;
+}
 
-    .orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(85px);
-      opacity: 0.42;
-      animation: floatOrb 14s ease-in-out infinite alternate;
-    }
+/* GALLERY */
+.gallery{
+ display:grid;
+ grid-template-columns:repeat(2,minmax(0,1fr));
+ gap:16px;
+}
+.photo{
+ padding:9px 9px 15px;
+ background:#241337;
+ border:1px solid #a855f755;
+ border-radius:15px;
+ box-shadow:0 8px 30px #0007;
+ transition:.3s;
+}
+.photo:hover{transform:translateY(-5px)}
+.photo img{
+ display:block;
+ width:100%;
+ aspect-ratio:4/5;
+ object-fit:cover;
+ border-radius:10px;
+ cursor:pointer;
+}
+.photo p{
+ text-align:center;
+ color:#e8caff;
+ font-family:"Cormorant Garamond",serif;
+ font-size:19px;
+ padding-top:10px;
+}
+.photo:last-child:nth-child(odd){
+ grid-column:1/-1;
+ width:60%;
+ justify-self:center;
+}
 
-    .orb-1 {
-      width: 360px;
-      height: 360px;
-      top: -90px;
-      left: -80px;
-      background: #7e22ce;
-    }
+/* VIDEO */
+.video-box{
+ border:1px solid #bd75ff;
+ border-radius:20px;
+ padding:8px;
+ background:#090610;
+ box-shadow:0 0 30px #8b36ff44;
+ overflow:hidden;
+}
+.video-box video{
+ width:100%;
+ max-height:500px;
+ display:block;
+ border-radius:13px;
+ background:#000;
+}
+.video-caption{
+ margin-top:18px;
+ color:var(--gold);
+ font-family:"Cormorant Garamond",serif;
+ font-size:23px;
+ font-style:italic;
+}
 
-    .orb-2 {
-      width: 420px;
-      height: 420px;
-      top: 38%;
-      right: -130px;
-      background: #4c1d95;
-      animation-delay: -5s;
-    }
+/* CAKE */
+.cake-area{text-align:center}
+.cake{
+ margin:35px auto 25px;
+ display:flex;
+ align-items:center;
+ flex-direction:column;
+}
+.flame{
+ width:17px;height:27px;
+ background:radial-gradient(circle,#fff 5%,#ffdf70 40%,#ff762e 75%);
+ border-radius:50% 50% 30% 30%;
+ box-shadow:0 0 22px #ffbc42,0 0 40px #ff9c31;
+ animation:flicker .3s infinite alternate;
+}
+@keyframes flicker{
+ to{transform:rotate(5deg) scale(1.1)}
+}
+.candle{
+ width:12px;height:40px;
+ background:repeating-linear-gradient(45deg,#f5c878 0 5px,#a855f7 5px 10px);
+}
+.cake-top{
+ width:165px;height:32px;
+ border-radius:12px 12px 5px 5px;
+ background:linear-gradient(90deg,#7624aa,#df9cff,#7624aa);
+}
+.cake-base{
+ width:210px;height:58px;
+ border-radius:5px 5px 15px 15px;
+ background:linear-gradient(90deg,#48136e,#903cc0,#48136e);
+ border-top:3px solid var(--gold);
+}
+.status{color:var(--gold);margin-top:20px;font-size:13px}
 
-    .orb-3 {
-      width: 300px;
-      height: 300px;
-      bottom: -80px;
-      left: 24%;
-      background: #9333ea;
-      animation-delay: -9s;
-    }
-
-    @keyframes floatOrb {
-      0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(35px, -28px) scale(1.12); }
-    }
-
-    .star {
-      position: absolute;
-      width: 3px;
-      height: 3px;
-      border-radius: 50%;
-      background: var(--lavender);
-      box-shadow: 0 0 8px var(--lavender);
-      animation: twinkle 3.6s ease-in-out infinite;
-    }
-
-    @keyframes twinkle {
-      0%, 100% { opacity: 0.15; transform: scale(0.8); }
-      50% { opacity: 0.95; transform: scale(1.35); }
-    }
-
-    .container {
-      position: relative;
-      z-index: 1;
-      max-width: 980px;
-      margin: 0 auto;
-      padding: 48px 20px 96px;
-    }
-
-    /* Hero */
-    .hero {
-      text-align: center;
-      padding: 48px 20px 56px;
-      border: 1px solid var(--border);
-      border-radius: 28px;
-      background: var(--surface);
-      backdrop-filter: blur(14px);
-      box-shadow: 0 24px 70px rgba(4, 1, 10, 0.65);
-    }
-
-    .eyebrow {
-      display: inline-block;
-      font-size: 0.9rem;
-      letter-spacing: 0.08em;
-      color: var(--gold);
-      border: 1px solid rgba(243, 198, 119, 0.35);
-      background: rgba(243, 198, 119, 0.08);
-      padding: 6px 16px;
-      border-radius: 999px;
-      margin-bottom: 18px;
-    }
-
-    h1 {
-      font-size: clamp(2.2rem, 5.2vw, 3.8rem);
-      font-weight: 700;
-      line-height: 1.25;
-      color: #ffffff;
-      text-shadow: 0 0 28px rgba(192, 132, 252, 0.35);
-    }
-
-    .hero-name {
-      color: var(--lavender);
-    }
-
-    .hero-sub {
-      margin-top: 14px;
-      font-size: 1.12rem;
-      color: var(--muted);
-      max-width: 640px;
-      margin-inline: auto;
-    }
-
-    .hero-en {
-      font-family: 'Cormorant Garamond', serif;
-      font-style: italic;
-      font-size: 1.35rem;
-      color: var(--gold);
-      margin-top: 8px;
-    }
-
-    .btn-row {
-      margin-top: 28px;
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    button {
-      cursor: pointer;
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 11px 22px;
-      font-family: 'Noto Serif Devanagari', 'Inter', sans-serif;
-      font-size: 0.95rem;
-      font-weight: 500;
-      color: var(--text);
-      background: rgba(168, 85, 247, 0.22);
-      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    button:hover {
-      transform: translateY(-2px);
-      background: rgba(168, 85, 247, 0.38);
-      box-shadow: 0 10px 24px rgba(168, 85, 247, 0.25);
-    }
-
-    button.primary {
-      background: linear-gradient(135deg, #9333ea, #c084fc);
-      color: #120524;
-      font-weight: 600;
-      border-color: transparent;
-    }
-
-    section {
-      margin-top: 44px;
-    }
-
-    .section-card {
-      border: 1px solid var(--border);
-      border-radius: 24px;
-      background: var(--surface);
-      backdrop-filter: blur(12px);
-      padding: 32px 26px;
-      box-shadow: 0 18px 50px rgba(4, 1, 10, 0.5);
-    }
-
-    .section-title {
-      font-size: 1.6rem;
-      color: var(--lavender);
-      margin-bottom: 6px;
-    }
-
-    .section-note {
-      font-size: 0.92rem;
-      color: var(--muted);
-      margin-bottom: 22px;
-    }
-
-    /* Editable Letter */
-    .letter-box {
-      background: rgba(14, 5, 28, 0.65);
-      border: 1px dashed rgba(216, 180, 254, 0.32);
-      border-radius: 18px;
-      padding: 24px;
-      outline: none;
-    }
-
-    .letter-box:focus {
-      border-style: solid;
-      border-color: var(--gold);
-    }
-
-    .letter-box p + p {
-      margin-top: 12px;
-    }
-
-    /* Polaroid Gallery */
-    .polaroid-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 22px;
-    }
-
-    .polaroid {
-      background: #230f40;
-      border: 1px solid rgba(216, 180, 254, 0.25);
-      border-radius: 16px;
-      padding: 12px 12px 16px;
-      transition: transform 0.25s ease;
-    }
-
-    .polaroid:hover {
-      transform: translateY(-6px) rotate(-0.6deg);
-    }
-
-    .photo-slot {
-      aspect-ratio: 4 / 5;
-      border-radius: 12px;
-      background: linear-gradient(160deg, rgba(168, 85, 247, 0.22), rgba(24, 9, 46, 0.9));
-      border: 1px dashed rgba(216, 180, 254, 0.35);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 12px;
-      cursor: pointer;
-      overflow: hidden;
-      position: relative;
-    }
-
-    .photo-slot img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      position: absolute;
-      inset: 0;
-    }
-
-    .photo-placeholder {
-      position: relative;
-      z-index: 1;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .caption-input {
-      margin-top: 12px;
-      width: 100%;
-      background: transparent;
-      border: none;
-      border-bottom: 1px solid rgba(216, 180, 254, 0.22);
-      color: var(--text);
-      font-family: 'Noto Serif Devanagari', 'Inter', sans-serif;
-      font-size: 0.95rem;
-      padding: 4px 2px;
-      outline: none;
-    }
-
-    .caption-input:focus {
-      border-bottom-color: var(--gold);
-    }
-
-    /* Video Section */
-    .video-frame {
-      border-radius: 18px;
-      overflow: hidden;
-      background: #090312;
-      border: 1px solid var(--border);
-      min-height: 260px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-
-    .video-frame video {
-      width: 100%;
-      max-height: 460px;
-      display: none;
-      background: #000;
-    }
-
-    .video-upload-prompt {
-      text-align: center;
-      padding: 36px 20px;
-      color: var(--muted);
-    }
-
-    .video-controls {
-      margin-top: 14px;
-      display: flex;
-      gap: 12px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-
-    /* Cake & Candle */
-    .cake-stage {
-      text-align: center;
-      padding: 12px 0 4px;
-    }
-
-    .cake-wrap {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      margin: 14px auto 22px;
-    }
-
-    .flame {
-      width: 18px;
-      height: 28px;
-      border-radius: 50% 50% 25% 25%;
-      background: radial-gradient(circle at 50% 70%, #fff7ed, #fbbf24 55%, #f97316 100%);
-      box-shadow: 0 0 22px #fbbf24, 0 0 42px rgba(251, 191, 36, 0.6);
-      animation: flicker 0.28s infinite alternate;
-      transform-origin: bottom center;
-      transition: opacity 0.35s ease, transform 0.35s ease;
-    }
-
-    .flame.blown {
-      opacity: 0;
-      transform: scale(0.2);
-      animation: none;
-    }
-
-    @keyframes flicker {
-      0% { transform: scale(0.95) rotate(-2deg); }
-      100% { transform: scale(1.06) rotate(2deg); }
-    }
-
-    .candle {
-      width: 12px;
-      height: 42px;
-      border-radius: 6px;
-      background: repeating-linear-gradient(
-        45deg,
-        #f3c677,
-        #f3c677 6px,
-        #a855f7 6px,
-        #a855f7 12px
-      );
-    }
-
-    .cake-top {
-      width: 190px;
-      height: 34px;
-      border-radius: 16px 16px 8px 8px;
-      background: linear-gradient(90deg, #9333ea, #c084fc, #9333ea);
-    }
-
-    .cake-base {
-      width: 220px;
-      height: 64px;
-      border-radius: 8px 8px 18px 18px;
-      background: linear-gradient(90deg, #4c1d95, #6b21a8, #4c1d95);
-      border-top: 3px solid var(--gold);
-    }
-
-    .wish-status {
-      margin-top: 14px;
-      font-size: 1.05rem;
-      color: var(--gold);
-      min-height: 28px;
-    }
-
-    /* Confetti */
-    .confetti-piece {
-      position: fixed;
-      top: -16px;
-      width: 10px;
-      height: 14px;
-      z-index: 50;
-      pointer-events: none;
-      border-radius: 2px;
-      animation: fall 2.8s linear forwards;
-    }
-
-    @keyframes fall {
-      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
-      100% { transform: translateY(105vh) rotate(620deg); opacity: 0; }
-    }
-
-    input[type="file"] {
-      display: none;
-    }
-  </style>
+/* LIGHTBOX */
+#lightbox{
+ display:none;
+ position:fixed;
+ inset:0;
+ background:#000f;
+ z-index:100;
+ align-items:center;
+ justify-content:center;
+ padding:15px;
+}
+#lightbox img{
+ max-width:95%;
+ max-height:90vh;
+ border-radius:15px;
+ box-shadow:0 0 35px #a855f7;
+ cursor:pointer;
+}
+.close{
+ position:absolute;
+ top:20px;right:20px;
+ font-size:28px;
+ color:white;
+ background:#241337;
+ border:0;
+ border-radius:50%;
+ width:45px;height:45px;
+}
+.confetti{
+ position:fixed;
+ top:-20px;
+ width:9px;height:14px;
+ z-index:90;
+ pointer-events:none;
+ animation:fall 3s linear forwards;
+}
+@keyframes fall{
+ to{transform:translateY(110vh) rotate(700deg);opacity:0}
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#a997bd;
+ font-size:12px;
+}
+@media(max-width:520px){
+ .section{padding:27px 15px}
+ .gallery{gap:10px}
+ .photo{padding:6px 6px 12px}
+ .letter{padding:20px}
+ .hero h1{font-size:53px}
+}
+</style>
 </head>
+
 <body>
-  <div class="ambient-layer" id="ambientLayer">
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
+<div id="particles"></div>
+
+<header class="hero">
+ <div class="eyebrow">✦ A SPECIAL DAY FOR SOMEONE SPECIAL ✦</div>
+
+ <h1>
+  Happy Birthday
+  <span>Jyeshtatha ❤️</span>
+ </h1>
+
+ <p class="hero-sub">
+  My Little Sister, My Forever Happiness.
+  You make every moment more beautiful.
+ </p>
+
+ <div class="date">19 DECEMBER</div>
+ <div class="date-caption">✦ YOUR SPECIAL DAY ✦</div>
+
+ <div class="hero-buttons">
+  <button class="btn" onclick="celebrate()">
+   OPEN YOUR SURPRISE 🎁
+  </button>
+  <button class="btn btn-outline" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">
+   Explore Memories ↓
+  </button>
+ </div>
+
+ <div class="scroll">SCROLL TO DISCOVER</div>
+</header>
+
+<main class="container">
+
+<section class="section">
+ <div class="section-head">
+  <div class="kicker">A LETTER FROM THE HEART</div>
+  <h2>For My Little Sister 💌</h2>
+  <p class="section-desc">A little message, filled with endless love.</p>
+ </div>
+
+ <div class="letter">
+  <p>प्रिय ज्येष्ठता, ❤️</p>
+
+  <p>
+   आज १९ डिसेंबर — माझ्या लाडक्या छोट्या बहिणीचा खास दिवस!
+   तुझ्या चेहऱ्यावरचं हसू असंच कायम राहो.
+   तुझी प्रत्येक इच्छा पूर्ण होवो आणि आयुष्यात तुला
+   भरभरून आनंद, प्रेम आणि यश मिळो.
+  </p>
+
+  <p>
+   तू माझ्यासाठी फक्त बहीण नाहीस, तर माझ्या आयुष्यातील
+   एक खूप सुंदर भाग आहेस. कितीही भांडणं झाली तरी
+   तुझी जागा कोणीच घेऊ शकत नाही.
+  </p>
+
+  <p class="en">
+   Happy Birthday to my sweetest little sister.
+   Keep shining, keep smiling and always believe in yourself.
+   I'll always be there for you. Love you forever! ❤️
+  </p>
+
+  <div class="signature">With lots of love ❤️</div>
+ </div>
+</section>
+
+<section class="section" id="memories">
+ <div class="section-head">
+  <div class="kicker">OUR BEAUTIFUL MOMENTS</div>
+  <h2>Beautiful Memories 📸</h2>
+  <p class="section-desc">Five memories, countless reasons to smile.</p>
+ </div>
+
+ <div class="gallery">
+  <div class="photo">
+   <img src="photo1.jpg" alt="Jyeshtatha memory 1" onclick="openPhoto(this)">
+   <p>My Beautiful Sister ❤️</p>
   </div>
 
-  <main class="container">
-    <header class="hero">
-      <div class="eyebrow">१९ डिसेंबर • SPECIAL BIRTHDAY EDITION</div>
-      <h1>वाढदिवसाच्या खूप खूप शुभेच्छा, <span class="hero-name">ज्येष्ठता</span>!</h1>
-      <p class="hero-sub">
-        माझी लाडकी लहान बहीण ज्येष्ठता — तुझ्या आयुष्यात नेहमी आनंद, आरोग्य, प्रेम आणि भरभरून यश येवो.
-      </p>
-      <p class="hero-en">Happy Birthday to my dear little sister Jyeshtatha — may your days shine with warmth and dreams.</p>
-      <div class="btn-row">
-        <button class="primary" id="celebrateBtn">शुभेच्छा साजऱ्या करा • Celebrate</button>
-        <button onclick="document.getElementById('wishSection').scrollIntoView({ behavior: 'smooth' })">
-          कँडल विझवा • Make a Wish
-        </button>
-      </div>
-    </header>
+  <div class="photo">
+   <img src="photo2.jpg" alt="Jyeshtatha memory 2" onclick="openPhoto(this)">
+   <p>Sweet Memories 💜</p>
+  </div>
 
-    <section class="section-card">
-      <h2 class="section-title">माझ्या लाडक्या लहान बहिणीसाठी पत्र</h2>
-      <p class="section-note">हा मजकूर क्लिक करून तू तुझ्या शब्दांत बदलू शकतोस.</p>
-      <div class="letter-box" contenteditable="true" id="letterBox">
-        <p>प्रिय ज्येष्ठता,</p>
-        <p>
-          आज १९ डिसेंबर — माझ्या लाडक्या लहान बहिणीचा खास दिवस! तू आमच्या घरातील गोडवा आणि हसू आहेस.
-          तुझी प्रत्येक इच्छा पूर्ण होवो आणि तुझं स्वप्नांचं जग नेहमी उजळत राहो.
-        </p>
-        <p class="en">
-          Dear little sister Jyeshtatha, Happy Birthday! Wishing you endless laughter, peace, and every bit of happiness you deserve.
-        </p>
-      </div>
-    </section>
+  <div class="photo">
+   <img src="photo3.jpg" alt="Jyeshtatha memory 3" onclick="openPhoto(this)">
+   <p>Keep Smiling ✨</p>
+  </div>
 
-    <section class="section-card">
-      <h2 class="section-title">खास आठवणींचे फोटो • Photo Memories</h2>
-      <p class="section-note">कोणत्याही फ्रेमवर क्लिक करून फोन किंवा लॅपटॉपमधून फोटो निवड आणि खाली कॅप्शन लिही.</p>
-      <div class="polaroid-grid">
-        <div class="polaroid">
-          <div class="photo-slot" onclick="triggerPhoto(0)">
-            <span class="photo-placeholder">+ फोटो १ निवडा</span>
-          </div>
-          <input class="caption-input" type="text" value="लाडकी ज्येष्ठता • Sweet memory" />
-        </div>
-        <div class="polaroid">
-          <div class="photo-slot" onclick="triggerPhoto(1)">
-            <span class="photo-placeholder">+ फोटो २ निवडा</span>
-          </div>
-          <input class="caption-input" type="text" value="गोड हसू • Pure joy" />
-        </div>
-        <div class="polaroid">
-          <div class="photo-slot" onclick="triggerPhoto(2)">
-            <span class="photo-placeholder">+ फोटो ३ निवडा</span>
-          </div>
-          <input class="caption-input" type="text" value="लहान बहिणीसोबत • Sister bond" />
-        </div>
-        <div class="polaroid">
-          <div class="photo-slot" onclick="triggerPhoto(3)">
-            <span class="photo-placeholder">+ फोटो ४ निवडा</span>
-          </div>
-          <input class="caption-input" type="text" value="१९ डिसेंबर खास क्षण • 19 Dec" />
-        </div>
-      </div>
-      <input type="file" id="photoInput" accept="image/*" />
-    </section>
+  <div class="photo">
+   <img src="photo4.jpg" alt="Jyeshtatha memory 4" onclick="openPhoto(this)">
+   <p>My Little Star 🌟</p>
+  </div>
 
-    <section class="section-card">
-      <h2 class="section-title">खास व्हिडिओ • Video Memory</h2>
-      <p class="section-note">ज्येष्ठतासाठी एक खास व्हिडिओ येथे अपलोड करून प्ले कर.</p>
-      <div class="video-frame" id="videoFrame">
-        <div class="video-upload-prompt" id="videoPrompt">
-          <p>अजून व्हिडिओ निवडलेला नाही.</p>
-          <p class="en">Select a special birthday video for Jyeshtatha</p>
-        </div>
-        <video id="birthdayVideo" controls playsinline></video>
-      </div>
-      <div class="video-controls">
-        <button class="primary" onclick="document.getElementById('videoInput').click()">
-          व्हिडिओ निवडा / बदला • Choose Video
-        </button>
-        <input class="caption-input" style="max-width: 420px; margin-top: 0;" type="text" value="ज्येष्ठतासाठी खास व्हिडिओ • Special Birthday Video" />
-      </div>
-      <input type="file" id="videoInput" accept="video/*" />
-    </section>
+  <div class="photo">
+   <img src="photo5.jpg" alt="Jyeshtatha memory 5" onclick="openPhoto(this)">
+   <p>Forever Special ❤️</p>
+  </div>
+ </div>
+</section>
 
-    <section class="section-card cake-stage" id="wishSection">
-      <h2 class="section-title">इच्छा माग आणि कँडल विझव • Make a Wish</h2>
-      <p class="section-note">लहान बहिणीच्या वाढदिवसाची इच्छा मनात धर आणि कँडल विझव.</p>
-      <div class="cake-wrap">
-        <div class="flame" id="candleFlame"></div>
-        <div class="candle"></div>
-        <div class="cake-top"></div>
-        <div class="cake-base"></div>
-      </div>
-      <div class="btn-row">
-        <button class="primary" id="blowBtn">कँडल विझव • Blow Candle</button>
-        <button id="relightBtn">पुन्हा पेटव • Relight</button>
-      </div>
-      <p class="wish-status" id="wishStatus">कँडल पेटलेली आहे — तुझी इच्छा माग!</p>
-    </section>
-  </main>
+<section class="section">
+ <div class="section-head">
+  <div class="kicker">A MOMENT TO REMEMBER</div>
+  <h2>Her Beautiful Moments 🎬</h2>
+  <p class="section-desc">A little video, a thousand beautiful memories.</p>
+ </div>
 
-  <script>
-    // Subtle dark-purple starfield
-    const ambientLayer = document.getElementById('ambientLayer');
-    for (let i = 0; i < 28; i++) {
-      const star = document.createElement('span');
-      star.className = 'star';
-      star.style.left = `${Math.random() * 100}%`;
-      star.style.top = `${Math.random() * 100}%`;
-      star.style.animationDelay = `${(Math.random() * 3.5).toFixed(2)}s`;
-      ambientLayer.appendChild(star);
-    }
+ <div class="video-box">
+  <video controls playsinline preload="metadata">
+   <source src="jyeshtatha.mp4" type="video/mp4">
+   Your browser does not support video.
+  </video>
+ </div>
 
-    // Confetti burst
-    function launchConfetti(count = 55) {
-      const colors = ['#d8b4fe', '#a855f7', '#f3c677', '#e879f9', '#c4b5fd'];
-      for (let i = 0; i < count; i++) {
-        const piece = document.createElement('div');
-        piece.className = 'confetti-piece';
-        piece.style.left = `${Math.random() * 100}vw`;
-        piece.style.background = colors[i % colors.length];
-        piece.style.animationDuration = `${(2.2 + Math.random() * 1.6).toFixed(2)}s`;
-        piece.style.animationDelay = `${(Math.random() * 0.35).toFixed(2)}s`;
-        document.body.appendChild(piece);
-        setTimeout(() => piece.remove(), 4200);
-      }
-    }
+ <p class="video-caption">This little star deserves the whole universe ✨</p>
+</section>
 
-    document.getElementById('celebrateBtn').addEventListener('click', () => {
-      launchConfetti(65);
-    });
+<section class="section cake-area" id="wishSection">
+ <div class="section-head">
+  <div class="kicker">MAKE A BEAUTIFUL WISH</div>
+  <h2>Make a Wish 🎂</h2>
+  <p class="section-desc">Close your eyes, make a wish and blow the candle!</p>
+ </div>
 
-    // 4 Polaroid image upload
-    let activeSlotIndex = 0;
-    const photoInput = document.getElementById('photoInput');
-    const photoSlots = document.querySelectorAll('.photo-slot');
+ <div class="cake">
+  <div class="flame" id="flame"></div>
+  <div class="candle"></div>
+  <div class="cake-top"></div>
+  <div class="cake-base"></div>
+ </div>
 
-    function triggerPhoto(index) {
-      activeSlotIndex = index;
-      photoInput.value = '';
-      photoInput.click();
-    }
+ <button class="btn" onclick="blowCandle()">BLOW THE CANDLE 🕯️</button>
+ <p class="status" id="status">May all your dreams come true ❤️</p>
+</section>
 
-    photoInput.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const url = URL.createObjectURL(file);
-      const slot = photoSlots[activeSlotIndex];
-      let img = slot.querySelector('img');
-      if (!img) {
-        img = document.createElement('img');
-        slot.appendChild(img);
-      }
-      img.src = url;
-      img.alt = 'Jyeshtatha memory photo';
-    });
+<section class="section">
+ <div class="section-head">
+  <div class="kicker">ONE LAST THING</div>
+  <h2>Happy Birthday Once Again! ❤️</h2>
+  <p class="section-desc">
+   You are loved more than words can ever express.
+   Keep shining, Jyeshtatha!
+  </p>
+ </div>
+ <div style="font-size:55px;text-align:center">🎂 🎉 💜</div>
+</section>
 
-    // Single video upload
-    const videoInput = document.getElementById('videoInput');
-    const birthdayVideo = document.getElementById('birthdayVideo');
-    const videoPrompt = document.getElementById('videoPrompt');
+</main>
 
-    videoInput.addEventListener('change', (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      const url = URL.createObjectURL(file);
-      birthdayVideo.src = url;
-      birthdayVideo.style.display = 'block';
-      videoPrompt.style.display = 'none';
-      birthdayVideo.load();
-    });
+<div id="lightbox" onclick="closePhoto()">
+ <button class="close" onclick="closePhoto()">×</button>
+ <img id="largePhoto" alt="Full size memory">
+</div>
 
-    // Blow candle & relight
-    const flame = document.getElementById('candleFlame');
-    const wishStatus = document.getElementById('wishStatus');
+<footer>
+ Made with ❤️ for Jyeshtatha • 19 December
+</footer>
 
-    document.getElementById('blowBtn').addEventListener('click', () => {
-      flame.classList.add('blown');
-      wishStatus.textContent = 'वा! ज्येष्ठताची इच्छा नक्की पूर्ण होवो! • Wish made!';
-      launchConfetti(50);
-    });
+<script>
+const particles=document.getElementById("particles");
 
-    document.getElementById('relightBtn').addEventListener('click', () => {
-      flame.classList.remove('blown');
-      wishStatus.textContent = 'कँडल पेटलेली आहे — तुझी इच्छा माग!';
-    });
-  </script>
+// Star background
+for(let i=0;i<45;i++){
+ const s=document.createElement("span");
+ s.className="star";
+ s.style.left=Math.random()*100+"vw";
+ s.style.top=Math.random()*100+"vh";
+ s.style.animationDelay=Math.random()*4+"s";
+ document.body.appendChild(s);
+}
+
+// Floating hearts
+function createParticle(){
+ const p=document.createElement("span");
+ p.className="particle";
+ p.textContent=["💜","✨","❤️","🌸"][Math.floor(Math.random()*4)];
+ p.style.left=Math.random()*100+"vw";
+ p.style.fontSize=(13+Math.random()*17)+"px";
+ p.style.animationDuration=(5+Math.random()*5)+"s";
+ particles.appendChild(p);
+ setTimeout(()=>p.remove(),11000);
+}
+setInterval(createParticle,700);
+
+// Confetti
+function celebrate(){
+ for(let i=0;i<90;i++){
+  const c=document.createElement("div");
+  c.className="confetti";
+  c.style.left=Math.random()*100+"vw";
+  c.style.background=["#d8b4fe","#a855f7","#f3c677","#e879f9","#ffffff"][i%5];
+  c.style.animationDelay=Math.random()*0.8+"s";
+  document.body.appendChild(c);
+  setTimeout(()=>c.remove(),4000);
+ }
+ document.getElementById("memories").scrollIntoView({behavior:"smooth"});
+}
+
+// Photo lightbox
+function openPhoto(img){
+ document.getElementById("largePhoto").src=img.src;
+ document.getElementById("lightbox").style.display="flex";
+}
+function closePhoto(){
+ document.getElementById("lightbox").style.display="none";
+}
+
+// Blow candle
+function blowCandle(){
+ document.getElementById("flame").style.opacity="0";
+ document.getElementById("flame").style.transform="scale(0)";
+ document.getElementById("status").textContent=
+ "Your wish is on its way! Happy Birthday Jyeshtatha! ❤️";
+ celebrate();
+}
+</script>
+
 </body>
 </html>
