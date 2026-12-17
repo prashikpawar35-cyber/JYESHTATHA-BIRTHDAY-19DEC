@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Jyeshtatha — १९ डिसेंबर</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Serif+Devanagari:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-deep: #0c0517;
+      --bg-mid: #17092b;
+      --surface: rgba(31, 13, 58, 0.72);
+      --surface-solid: #1e0c38;
+      --border: rgba(216, 180, 254, 0.18);
+      --text: #f5efff;
+      --muted: #c4b0e6;
+      --lavender: #d8b4fe;
+      --amethyst: #a855f7;
+      --gold: #f3c677;
+      --rose: #e879f9;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      background: radial-gradient(circle at 20% 15%, #260d47 0%, var(--bg-mid) 45%, var(--bg-deep) 100%);
+      color: var(--text);
+      font-family: 'Noto Serif Devanagari', 'Inter', sans-serif;
+      line-height: 1.7;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .en {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .sans {
+      font-family: 'Inter', sans-serif;
+    }
+
+    /* Ambient dark purple animations */
+    .ambient-layer {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      overflow: hidden;
+    }
+
+    .orb {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(85px);
+      opacity: 0.42;
+      animation: floatOrb 14s ease-in-out infinite alternate;
+    }
+
+    .orb-1 {
+      width: 360px;
+      height: 360px;
+      top: -90px;
+      left: -80px;
+      background: #7e22ce;
+    }
+
+    .orb-2 {
+      width: 420px;
+      height: 420px;
+      top: 38%;
+      right: -130px;
+      background: #4c1d95;
+      animation-delay: -5s;
+    }
+
+    .orb-3 {
+      width: 300px;
+      height: 300px;
+      bottom: -80px;
+      left: 24%;
+      background: #9333ea;
+      animation-delay: -9s;
+    }
+
+    @keyframes floatOrb {
+      0% { transform: translate(0, 0) scale(1); }
+      100% { transform: translate(35px, -28px) scale(1.12); }
+    }
+
+    .star {
+      position: absolute;
+      width: 3px;
+      height: 3px;
+      border-radius: 50%;
+      background: var(--lavender);
+      box-shadow: 0 0 8px var(--lavender);
+      animation: twinkle 3.6s ease-in-out infinite;
+    }
+
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.15; transform: scale(0.8); }
+      50% { opacity: 0.95; transform: scale(1.35); }
+    }
+
+    .container {
+      position: relative;
+      z-index: 1;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 48px 20px 96px;
+    }
+
+    /* Hero */
+    .hero {
+      text-align: center;
+      padding: 48px 20px 56px;
+      border: 1px solid var(--border);
+      border-radius: 28px;
+      background: var(--surface);
+      backdrop-filter: blur(14px);
+      box-shadow: 0 24px 70px rgba(4, 1, 10, 0.65);
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.9rem;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      border: 1px solid rgba(243, 198, 119, 0.35);
+      background: rgba(243, 198, 119, 0.08);
+      padding: 6px 16px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(2.2rem, 5.2vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.25;
+      color: #ffffff;
+      text-shadow: 0 0 28px rgba(192, 132, 252, 0.35);
+    }
+
+    .hero-name {
+      color: var(--lavender);
+    }
+
+    .hero-sub {
+      margin-top: 14px;
+      font-size: 1.12rem;
+      color: var(--muted);
+      max-width: 640px;
+      margin-inline: auto;
+    }
+
+    .hero-en {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: 1.35rem;
+      color: var(--gold);
+      margin-top: 8px;
+    }
+
+    .btn-row {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 11px 22px;
+      font-family: 'Noto Serif Devanagari', 'Inter', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--text);
+      background: rgba(168, 85, 247, 0.22);
+      transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    button:hover {
+      transform: translateY(-2px);
+      background: rgba(168, 85, 247, 0.38);
+      box-shadow: 0 10px 24px rgba(168, 85, 247, 0.25);
+    }
+
+    button.primary {
+      background: linear-gradient(135deg, #9333ea, #c084fc);
+      color: #120524;
+      font-weight: 600;
+      border-color: transparent;
+    }
+
+    section {
+      margin-top: 44px;
+    }
+
+    .section-card {
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      background: var(--surface);
+      backdrop-filter: blur(12px);
+      padding: 32px 26px;
+      box-shadow: 0 18px 50px rgba(4, 1, 10, 0.5);
+    }
+
+    .section-title {
+      font-size: 1.6rem;
+      color: var(--lavender);
+      margin-bottom: 6px;
+    }
+
+    .section-note {
+      font-size: 0.92rem;
+      color: var(--muted);
+      margin-bottom: 22px;
+    }
+
+    /* Editable Letter */
+    .letter-box {
+      background: rgba(14, 5, 28, 0.65);
+      border: 1px dashed rgba(216, 180, 254, 0.32);
+      border-radius: 18px;
+      padding: 24px;
+      outline: none;
+    }
+
+    .letter-box:focus {
+      border-style: solid;
+      border-color: var(--gold);
+    }
+
+    .letter-box p + p {
+      margin-top: 12px;
+    }
+
+    /* Polaroid Gallery */
+    .polaroid-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 22px;
+    }
+
+    .polaroid {
+      background: #230f40;
+      border: 1px solid rgba(216, 180, 254, 0.25);
+      border-radius: 16px;
+      padding: 12px 12px 16px;
+      transition: transform 0.25s ease;
+    }
+
+    .polaroid:hover {
+      transform: translateY(-6px) rotate(-0.6deg);
+    }
+
+    .photo-slot {
+      aspect-ratio: 4 / 5;
+      border-radius: 12px;
+      background: linear-gradient(160deg, rgba(168, 85, 247, 0.22), rgba(24, 9, 46, 0.9));
+      border: 1px dashed rgba(216, 180, 254, 0.35);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 12px;
+      cursor: pointer;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .photo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      position: absolute;
+      inset: 0;
+    }
+
+    .photo-placeholder {
+      position: relative;
+      z-index: 1;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .caption-input {
+      margin-top: 12px;
+      width: 100%;
+      background: transparent;
+      border: none;
+      border-bottom: 1px solid rgba(216, 180, 254, 0.22);
+      color: var(--text);
+      font-family: 'Noto Serif Devanagari', 'Inter', sans-serif;
+      font-size: 0.95rem;
+      padding: 4px 2px;
+      outline: none;
+    }
+
+    .caption-input:focus {
+      border-bottom-color: var(--gold);
+    }
+
+    /* Video Section */
+    .video-frame {
+      border-radius: 18px;
+      overflow: hidden;
+      background: #090312;
+      border: 1px solid var(--border);
+      min-height: 260px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .video-frame video {
+      width: 100%;
+      max-height: 460px;
+      display: none;
+      background: #000;
+    }
+
+    .video-upload-prompt {
+      text-align: center;
+      padding: 36px 20px;
+      color: var(--muted);
+    }
+
+    .video-controls {
+      margin-top: 14px;
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    /* Cake & Candle */
+    .cake-stage {
+      text-align: center;
+      padding: 12px 0 4px;
+    }
+
+    .cake-wrap {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      margin: 14px auto 22px;
+    }
+
+    .flame {
+      width: 18px;
+      height: 28px;
+      border-radius: 50% 50% 25% 25%;
+      background: radial-gradient(circle at 50% 70%, #fff7ed, #fbbf24 55%, #f97316 100%);
+      box-shadow: 0 0 22px #fbbf24, 0 0 42px rgba(251, 191, 36, 0.6);
+      animation: flicker 0.28s infinite alternate;
+      transform-origin: bottom center;
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+
+    .flame.blown {
+      opacity: 0;
+      transform: scale(0.2);
+      animation: none;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(0.95) rotate(-2deg); }
+      100% { transform: scale(1.06) rotate(2deg); }
+    }
+
+    .candle {
+      width: 12px;
+      height: 42px;
+      border-radius: 6px;
+      background: repeating-linear-gradient(
+        45deg,
+        #f3c677,
+        #f3c677 6px,
+        #a855f7 6px,
+        #a855f7 12px
+      );
+    }
+
+    .cake-top {
+      width: 190px;
+      height: 34px;
+      border-radius: 16px 16px 8px 8px;
+      background: linear-gradient(90deg, #9333ea, #c084fc, #9333ea);
+    }
+
+    .cake-base {
+      width: 220px;
+      height: 64px;
+      border-radius: 8px 8px 18px 18px;
+      background: linear-gradient(90deg, #4c1d95, #6b21a8, #4c1d95);
+      border-top: 3px solid var(--gold);
+    }
+
+    .wish-status {
+      margin-top: 14px;
+      font-size: 1.05rem;
+      color: var(--gold);
+      min-height: 28px;
+    }
+
+    /* Confetti */
+    .confetti-piece {
+      position: fixed;
+      top: -16px;
+      width: 10px;
+      height: 14px;
+      z-index: 50;
+      pointer-events: none;
+      border-radius: 2px;
+      animation: fall 2.8s linear forwards;
+    }
+
+    @keyframes fall {
+      0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+      100% { transform: translateY(105vh) rotate(620deg); opacity: 0; }
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient-layer" id="ambientLayer">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="eyebrow">१९ डिसेंबर • SPECIAL BIRTHDAY EDITION</div>
+      <h1>वाढदिवसाच्या खूप खूप शुभेच्छा, <span class="hero-name">ज्येष्ठता</span>!</h1>
+      <p class="hero-sub">
+        माझी लाडकी लहान बहीण ज्येष्ठता — तुझ्या आयुष्यात नेहमी आनंद, आरोग्य, प्रेम आणि भरभरून यश येवो.
+      </p>
+      <p class="hero-en">Happy Birthday to my dear little sister Jyeshtatha — may your days shine with warmth and dreams.</p>
+      <div class="btn-row">
+        <button class="primary" id="celebrateBtn">शुभेच्छा साजऱ्या करा • Celebrate</button>
+        <button onclick="document.getElementById('wishSection').scrollIntoView({ behavior: 'smooth' })">
+          कँडल विझवा • Make a Wish
+        </button>
+      </div>
+    </header>
+
+    <section class="section-card">
+      <h2 class="section-title">माझ्या लाडक्या लहान बहिणीसाठी पत्र</h2>
+      <p class="section-note">हा मजकूर क्लिक करून तू तुझ्या शब्दांत बदलू शकतोस.</p>
+      <div class="letter-box" contenteditable="true" id="letterBox">
+        <p>प्रिय ज्येष्ठता,</p>
+        <p>
+          आज १९ डिसेंबर — माझ्या लाडक्या लहान बहिणीचा खास दिवस! तू आमच्या घरातील गोडवा आणि हसू आहेस.
+          तुझी प्रत्येक इच्छा पूर्ण होवो आणि तुझं स्वप्नांचं जग नेहमी उजळत राहो.
+        </p>
+        <p class="en">
+          Dear little sister Jyeshtatha, Happy Birthday! Wishing you endless laughter, peace, and every bit of happiness you deserve.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-card">
+      <h2 class="section-title">खास आठवणींचे फोटो • Photo Memories</h2>
+      <p class="section-note">कोणत्याही फ्रेमवर क्लिक करून फोन किंवा लॅपटॉपमधून फोटो निवड आणि खाली कॅप्शन लिही.</p>
+      <div class="polaroid-grid">
+        <div class="polaroid">
+          <div class="photo-slot" onclick="triggerPhoto(0)">
+            <span class="photo-placeholder">+ फोटो १ निवडा</span>
+          </div>
+          <input class="caption-input" type="text" value="लाडकी ज्येष्ठता • Sweet memory" />
+        </div>
+        <div class="polaroid">
+          <div class="photo-slot" onclick="triggerPhoto(1)">
+            <span class="photo-placeholder">+ फोटो २ निवडा</span>
+          </div>
+          <input class="caption-input" type="text" value="गोड हसू • Pure joy" />
+        </div>
+        <div class="polaroid">
+          <div class="photo-slot" onclick="triggerPhoto(2)">
+            <span class="photo-placeholder">+ फोटो ३ निवडा</span>
+          </div>
+          <input class="caption-input" type="text" value="लहान बहिणीसोबत • Sister bond" />
+        </div>
+        <div class="polaroid">
+          <div class="photo-slot" onclick="triggerPhoto(3)">
+            <span class="photo-placeholder">+ फोटो ४ निवडा</span>
+          </div>
+          <input class="caption-input" type="text" value="१९ डिसेंबर खास क्षण • 19 Dec" />
+        </div>
+      </div>
+      <input type="file" id="photoInput" accept="image/*" />
+    </section>
+
+    <section class="section-card">
+      <h2 class="section-title">खास व्हिडिओ • Video Memory</h2>
+      <p class="section-note">ज्येष्ठतासाठी एक खास व्हिडिओ येथे अपलोड करून प्ले कर.</p>
+      <div class="video-frame" id="videoFrame">
+        <div class="video-upload-prompt" id="videoPrompt">
+          <p>अजून व्हिडिओ निवडलेला नाही.</p>
+          <p class="en">Select a special birthday video for Jyeshtatha</p>
+        </div>
+        <video id="birthdayVideo" controls playsinline></video>
+      </div>
+      <div class="video-controls">
+        <button class="primary" onclick="document.getElementById('videoInput').click()">
+          व्हिडिओ निवडा / बदला • Choose Video
+        </button>
+        <input class="caption-input" style="max-width: 420px; margin-top: 0;" type="text" value="ज्येष्ठतासाठी खास व्हिडिओ • Special Birthday Video" />
+      </div>
+      <input type="file" id="videoInput" accept="video/*" />
+    </section>
+
+    <section class="section-card cake-stage" id="wishSection">
+      <h2 class="section-title">इच्छा माग आणि कँडल विझव • Make a Wish</h2>
+      <p class="section-note">लहान बहिणीच्या वाढदिवसाची इच्छा मनात धर आणि कँडल विझव.</p>
+      <div class="cake-wrap">
+        <div class="flame" id="candleFlame"></div>
+        <div class="candle"></div>
+        <div class="cake-top"></div>
+        <div class="cake-base"></div>
+      </div>
+      <div class="btn-row">
+        <button class="primary" id="blowBtn">कँडल विझव • Blow Candle</button>
+        <button id="relightBtn">पुन्हा पेटव • Relight</button>
+      </div>
+      <p class="wish-status" id="wishStatus">कँडल पेटलेली आहे — तुझी इच्छा माग!</p>
+    </section>
+  </main>
+
+  <script>
+    // Subtle dark-purple starfield
+    const ambientLayer = document.getElementById('ambientLayer');
+    for (let i = 0; i < 28; i++) {
+      const star = document.createElement('span');
+      star.className = 'star';
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.top = `${Math.random() * 100}%`;
+      star.style.animationDelay = `${(Math.random() * 3.5).toFixed(2)}s`;
+      ambientLayer.appendChild(star);
+    }
+
+    // Confetti burst
+    function launchConfetti(count = 55) {
+      const colors = ['#d8b4fe', '#a855f7', '#f3c677', '#e879f9', '#c4b5fd'];
+      for (let i = 0; i < count; i++) {
+        const piece = document.createElement('div');
+        piece.className = 'confetti-piece';
+        piece.style.left = `${Math.random() * 100}vw`;
+        piece.style.background = colors[i % colors.length];
+        piece.style.animationDuration = `${(2.2 + Math.random() * 1.6).toFixed(2)}s`;
+        piece.style.animationDelay = `${(Math.random() * 0.35).toFixed(2)}s`;
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 4200);
+      }
+    }
+
+    document.getElementById('celebrateBtn').addEventListener('click', () => {
+      launchConfetti(65);
+    });
+
+    // 4 Polaroid image upload
+    let activeSlotIndex = 0;
+    const photoInput = document.getElementById('photoInput');
+    const photoSlots = document.querySelectorAll('.photo-slot');
+
+    function triggerPhoto(index) {
+      activeSlotIndex = index;
+      photoInput.value = '';
+      photoInput.click();
+    }
+
+    photoInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      const slot = photoSlots[activeSlotIndex];
+      let img = slot.querySelector('img');
+      if (!img) {
+        img = document.createElement('img');
+        slot.appendChild(img);
+      }
+      img.src = url;
+      img.alt = 'Jyeshtatha memory photo';
+    });
+
+    // Single video upload
+    const videoInput = document.getElementById('videoInput');
+    const birthdayVideo = document.getElementById('birthdayVideo');
+    const videoPrompt = document.getElementById('videoPrompt');
+
+    videoInput.addEventListener('change', (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      birthdayVideo.src = url;
+      birthdayVideo.style.display = 'block';
+      videoPrompt.style.display = 'none';
+      birthdayVideo.load();
+    });
+
+    // Blow candle & relight
+    const flame = document.getElementById('candleFlame');
+    const wishStatus = document.getElementById('wishStatus');
+
+    document.getElementById('blowBtn').addEventListener('click', () => {
+      flame.classList.add('blown');
+      wishStatus.textContent = 'वा! ज्येष्ठताची इच्छा नक्की पूर्ण होवो! • Wish made!';
+      launchConfetti(50);
+    });
+
+    document.getElementById('relightBtn').addEventListener('click', () => {
+      flame.classList.remove('blown');
+      wishStatus.textContent = 'कँडल पेटलेली आहे — तुझी इच्छा माग!';
+    });
+  </script>
+</body>
+</html>
